@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Amina Bajrektarević",
+    "index": "IB101",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/sejla-muminovic/rmas-api/main/api/api/img/nepostojeca.png"
+  },
+  {
+    "id": 2,
+    "name": "Amir Imširović",
+    "index": "IB102",
+    "year": 2,
+    "photoUrl": "https://raw.githubusercontent.com/sejla-muminovic/rmas-api/main/api/api/img/amir.png"
+  }
+]
